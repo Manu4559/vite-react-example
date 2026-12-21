@@ -22,4 +22,3 @@ git commit -m 'deploy'
 
 # if you are deploying to https://<USERNAME>.github.io/<REPO>
 # git push -f git@github.com:Manu4559/vite-react-example.git main:gh-pages
-
